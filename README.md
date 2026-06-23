@@ -43,23 +43,12 @@ In Obsidian, choose **Open folder as vault** and select the `Work Vault Template
 ### Step 3: Rename the vault (optional)
 You can rename the folder to anything you like — e.g. `My Work Vault`. Obsidian uses the folder name as the vault name.
 
-### Step 4: Install the Kanban plugin
-This vault uses one community plugin: **Obsidian Kanban**.
-1. Open Settings → Community plugins → Browse
-2. Search for "Kanban" and install it
-3. Enable it
+### Step 4: Connect an AI agent
+The vault's `.instructions.md` is the system prompt for your AI agent — it defines all the processing rules. Point any AI coding assistant (Claude Code, Cursor, Copilot, etc.) to this vault folder and it will pick up the instructions automatically.
 
-### Step 5: Set up the AI agent (Claude Code)
-This vault is designed to work with [Claude Code](https://claude.ai/code) — Anthropic's AI coding assistant — as the processing agent.
+The `.github/prompts/` folder contains named prompts (`process-inbox`, `prettify-links`, `sync-project-docs-index`) you can invoke directly from your agent.
 
-1. Install Claude Code: `npm install -g @anthropic-ai/claude-code`
-2. Open the vault folder in your terminal or IDE
-3. The `.instructions.md` file at the vault root is automatically loaded as the agent's system prompt when you run Claude Code inside this directory
-4. The `.github/prompts/` folder contains named prompts you can invoke with `/process-inbox`, `/prettify-links`, etc.
-
-> [!note] You can use a different AI assistant, but you'll need to adapt the `.instructions.md` to its prompt format.
-
-### Step 6: Configure Project Awareness (optional but recommended)
+### Step 5: Configure Project Awareness (optional but recommended)
 If you work on a software project with its own documentation, fill in the **Project Awareness** section in `.instructions.md`:
 - Point it to your project's docs folder
 - Create `knowledge/project-docs-index.md` with a topic → file map
@@ -73,7 +62,7 @@ If you work on a software project with its own documentation, fill in the **Proj
 Obsidian automatically creates a new daily note at `inbox/YYYY-MM-DD.md` using `templates/daily.md`.
 
 ### Throughout the day
-Open the daily note and **dump everything**:
+Open the daily note and **dump all relevant information**:
 - Meeting notes under `## Meetings`
 - Action items under `## Todos`
 - Things you learned under `## Knowledge`
