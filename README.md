@@ -2,7 +2,7 @@
 
 ## What is this?
 
-This is a structured **personal thinking layer** for your daily work — built on [Obsidian](https://obsidian.md) and designed to work with an AI agent (Claude Code).
+This is a structured **personal thinking layer** for your daily work — built on [Obsidian](https://obsidian.md) and designed to work with an AI agent.
 
 It is **not** a second brain for everything in your life. It is **not** a company wiki. It is a fast-capture system for your working day: meetings, decisions, action items, ideas, and knowledge fragments — all linked, tagged, and searchable.
 
@@ -44,7 +44,7 @@ In Obsidian, choose **Open folder as vault** and select the `Work Vault Template
 You can rename the folder to anything you like — e.g. `My Work Vault`. Obsidian uses the folder name as the vault name.
 
 ### Step 4: Connect an AI agent
-The vault's `.instructions.md` is the system prompt for your AI agent — it defines all the processing rules. Point any AI coding assistant (Claude Code, Cursor, Copilot, etc.) to this vault folder and it will pick up the instructions automatically.
+The vault's `.instructions.md` is the system prompt for your AI agent — it defines all the processing rules. Point your AI coding assistant to this vault folder and it will pick up the instructions automatically.
 
 The `.github/prompts/` folder contains named prompts (`process-inbox`, `prettify-links`, `sync-project-docs-index`) you can invoke directly from your agent.
 
@@ -178,4 +178,4 @@ Open `tags.md` and add topic tags that match your domain. The more precise your 
 - **Use `[[wikilinks]]` even for things that don't exist yet.** Obsidian shows them as unresolved — which is a useful map of gaps in your knowledge.
 - **The `## Random` section is your friend.** If you're not sure where something goes, put it in Random. The agent will classify it.
 - **Agent callouts are powerful.** `> [!agent] Do X` inside any section of the daily note is a direct command to the agent — use it to trigger diagrams, summaries, or any custom action.
-- **Weekly cleanup.** Run "do a weekly cleanup" in Claude Code to catch orphan notes, near-duplicates, and stale todos.
+- **Weekly cleanup (optional).** Ask your agent to "do a weekly cleanup" to catch orphan notes, near-duplicates, and stale todos.
