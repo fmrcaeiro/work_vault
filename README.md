@@ -40,13 +40,15 @@ Download and install [Obsidian](https://obsidian.md). It's free.
 ### Step 2: Open this vault
 In Obsidian, choose **Open folder as vault** and select the `Work Vault Template` folder. Obsidian will recognize the `.obsidian/` config and restore all settings.
 
+The **Daily Notes** core plugin is pre-enabled and pre-configured to create a new note in `inbox/` using `templates/daily.md` each time you open Obsidian. You can verify or adjust this under Settings → Daily notes.
+
 ### Step 3: Rename the vault (optional)
 You can rename the folder to anything you like — e.g. `My Work Vault`. Obsidian uses the folder name as the vault name.
 
 ### Step 4: Connect an AI agent
 The vault's `.instructions.md` is the system prompt for your AI agent — it defines all the processing rules. Point your AI coding assistant to this vault folder and it will pick up the instructions automatically.
 
-The `.github/prompts/` folder contains named prompts (`process-inbox`, `prettify-links`, `sync-project-docs-index`) you can invoke directly from your agent.
+The `prompts/` folder contains named prompts (`process-inbox`, `prettify-links`) you can invoke directly from your agent.
 
 > **Recommended:** Add this vault folder to the same VS Code workspace as your work repositories. This lets the agent cross-reference your personal notes with project code and documentation — enriching both in the same context window.
 
@@ -165,7 +167,7 @@ Each todo file covers **one topic** — e.g. `todos/onboarding.md`, `todos/api-m
 Edit `meetings/recurring-meetings.md` and add rows for your real recurring meetings.
 
 ### Connect to project docs
-Fill in the **Project Awareness** section of `.instructions.md` with your repo's docs path and a topic→file map. Then use the `sync-project-docs-index` prompt to keep it in sync.
+Fill in the **Project Awareness** section of `.instructions.md` with your repo's docs path and a topic→file map.
 
 ### Extend the tag registry
 Open `tags.md` and add topic tags that match your domain. The more precise your tags, the better the agent's routing and filtering.
