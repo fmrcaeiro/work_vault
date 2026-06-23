@@ -48,6 +48,8 @@ The vault's `.instructions.md` is the system prompt for your AI agent — it def
 
 The `.github/prompts/` folder contains named prompts (`process-inbox`, `prettify-links`, `sync-project-docs-index`) you can invoke directly from your agent.
 
+> **Recommended:** Add this vault folder to the same VS Code workspace as your work repositories. This lets the agent cross-reference your personal notes with project code and documentation — enriching both in the same context window.
+
 ### Step 5: Configure Project Awareness (optional but recommended)
 If you work on a software project with its own documentation, fill in the **Project Awareness** section in `.instructions.md`:
 - Point it to your project's docs folder
